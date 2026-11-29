@@ -1,7 +1,5 @@
 # KHKT2627 — Hệ hỗ trợ giao tiếp Ngôn ngữ Ký hiệu Việt Nam – tiếng Việt
 
-![Logo](docs/logo/logo_lockup_v2.png)
-
 **Đề tài:** Phát triển hệ thống hỗ trợ giao tiếp giữa Ngôn ngữ Ký hiệu
 Việt Nam và tiếng Việt ứng dụng trí tuệ nhân tạo.
 
@@ -37,9 +35,7 @@ KHKT2627/
 ├── docs/
 │   ├── poster-khkt.md        Poster dự thi KHKT (link Canva + tóm tắt)
 │   ├── dinh-vi-du-an.md      Định vị dự án + vòng học 2 chiều
-│   ├── review-vsl-translator.md  Nhận xét hệ nhận diện (chiều xuôi)
-│   ├── bia_trinh_bay_v2.png  Bìa trình bày 16:9
-│   └── logo/                 Logo v2 (bản thường + nền trong suốt)
+│   └── review-vsl-translator.md  Nhận xét hệ nhận diện (chiều xuôi)
 ├── vsl-translator/            Chiều xuôi (nhận diện ký hiệu → tiếng Việt)
 │   └── README.md             Ghi chú: đang chờ bổ sung (xem dưới)
 └── reverse/                   Chiều ngược (code mới của dự án)
