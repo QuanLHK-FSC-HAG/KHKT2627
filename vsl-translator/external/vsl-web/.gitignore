@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.env
+
+# chép từ node_modules + src/builtin bởi scripts/copy-mediapipe.mjs
+/public/mediapipe/
+
+# chứng chỉ tự ký của scripts/dev-lan.mjs
+/certificates/
