@@ -8,6 +8,11 @@ và tiếng Việt ứng dụng trí tuệ nhân tạo.**
 Cuộc thi Khoa học Kĩ thuật cấp thành phố · 2026–2027, lĩnh vực 07 · Máy tính.
 Xem poster dự thi: [docs/poster-khkt.md](poster-khkt.md).
 
+## Nhóm thực hiện
+
+- **Học sinh thực hiện:** Trung Trần
+- **Giáo viên hướng dẫn:** Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
+
 ## Định vị: công cụ hỗ trợ người mới học
 
 Hệ thống này **không** đặt mục tiêu dịch thuật đầy đủ thay cho người phiên

@@ -9,6 +9,11 @@ Việt Nam và tiếng Việt ứng dụng trí tuệ nhân tạo.
 **Poster dự thi:** [docs/poster-khkt.md](docs/poster-khkt.md) (link Canva +
 tóm tắt nội dung; file poster gốc sẽ bổ sung sau).
 
+## Nhóm thực hiện
+
+- **Học sinh thực hiện:** Trung Trần
+- **Giáo viên hướng dẫn:** Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
+
 ## Định vị: công cụ hỗ trợ người mới học
 
 Hệ thống này hỗ trợ **người mới bắt đầu chuyển từ ngôn ngữ hình thể
