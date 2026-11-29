@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Học ký hiệu VSL — Chiều ngược (tiếng Việt → ký hiệu)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Học ký hiệu VSL</h1>
+  <p class="sub">Chiều ngược: gõ hoặc nói tiếng Việt → xem ký hiệu chuẩn bằng video người thật</p>
+</header>
+
+<main>
+  <section class="card" id="translate-card">
+    <h2>Dịch câu sang ký hiệu</h2>
+    <textarea id="input-text" rows="2" placeholder="Ví dụ: Xin chào, tôi tên là Trung"></textarea>
+    <div class="row">
+      <button id="btn-translate" class="btn primary">Dịch sang ký hiệu</button>
+      <button id="btn-speak" class="btn">🎙 Nói</button>
+      <button id="btn-clear" class="btn ghost">Xóa</button>
+    </div>
+    <p class="hint" id="speech-hint">Nút “Nói” dùng nhận giọng nói của trình duyệt (Chrome/Edge, tiếng Việt). Không có micro hoặc trình duyệt không hỗ trợ thì cứ gõ chữ.</p>
+    <div class="chips" id="sign-chips"></div>
+    <p class="warn" id="warn-box" hidden></p>
+  </section>
+
+  <section class="card" id="player-card">
+    <h2>Trình phát ký hiệu</h2>
+    <div class="video-wrap">
+      <video id="player" controls playsinline preload="auto"></video>
+      <div id="no-clip" class="no-clip" hidden>
+        <p class="no-clip-sign" id="no-clip-sign">—</p>
+        <p>Chưa có clip video cho ký hiệu này trong repo.<br>Xem reverse/assets/sign_clips/README.md để bổ sung.</p>
+      </div>
+    </div>
+    <p class="now">Đang phát: <strong id="now-sign">—</strong> <span id="now-pos"></span></p>
+    <div class="row">
+      <button id="btn-prev" class="btn">◀ Trước</button>
+      <button id="btn-playpause" class="btn primary">▶ Phát</button>
+      <button id="btn-next" class="btn">Sau ▶</button>
+      <button id="btn-repeat" class="btn" aria-pressed="false">↻ Lặp</button>
+    </div>
+  </section>
+
+  <section class="card" id="learn-card">
+    <h2>Học từng ký hiệu <span class="muted" id="learn-count"></span></h2>
+    <p class="hint">Bấm vào một ký hiệu để xem clip. Ký hiệu chưa có clip sẽ hiện thẻ trống.</p>
+    <div class="grid" id="learn-grid"></div>
+  </section>
+</main>
+
+<footer>
+  <p class="credit"><span style="color:#0066B3">Designed by</span> <span style="color:#F26522">QuanLHK</span> <span style="color:#16A34A">(with AI)</span></p>
+  <p class="muted">KHKT2627 · Hệ hỗ trợ giao tiếp Ngôn ngữ Ký hiệu Việt Nam – tiếng Việt · Chiều ngược dùng video người thật, chưa có avatar 3D.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
