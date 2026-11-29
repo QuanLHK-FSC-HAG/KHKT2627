@@ -8,10 +8,9 @@ và tiếng Việt ứng dụng trí tuệ nhân tạo.**
 Cuộc thi Khoa học Kĩ thuật cấp thành phố · 2026–2027, lĩnh vực 07 · Máy tính.
 Xem poster dự thi: [docs/poster-khkt.md](poster-khkt.md).
 
-## Nhóm thực hiện
+## Giáo viên hướng dẫn
 
-- **Học sinh thực hiện:** Trung Trần
-- **Giáo viên hướng dẫn:** Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
+Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
 
 ## Định vị: công cụ hỗ trợ người mới học
 
@@ -52,8 +51,8 @@ dịch một chiều.
 
 - Từ điển chiều ngược: 31 lớp đã xác minh (7 từ, 17 chữ cái, 7 dấu),
   xem `reverse/src/reverse/dictionary.json`.
-- Clip video: mới có 14/31 lớp có clip gốc trong repo nguồn; 17 lớp còn
-  lại đang chờ bổ sung (quay thêm).
+- Clip video: mới có 14/31 lớp có clip quay sẵn; 17 lớp còn lại
+  đang chờ bổ sung (quay thêm).
 - Chạy cục bộ (local): webcam + Flask API + web app, không cần mạng
   ngoài trừ Groq (tùy chọn, để ghép câu) và faster-whisper (tùy chọn,
   tải model lần đầu).

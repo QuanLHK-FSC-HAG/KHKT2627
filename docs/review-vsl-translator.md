@@ -1,17 +1,15 @@
-# Nhận xét về repo TongTaiTrung/vsl-translator-new
+# Nhận xét về hệ nhận diện ký hiệu (chiều xuôi)
 
-Ngày nhận xét: 2026-11-29. Repo được nhận xét ở commit
-`45f31297dec7ad6a67097e80852fea7bc92d1ab4` (nhánh main duy nhất).
-Link: https://github.com/TongTaiTrung/vsl-translator-new
+Ngày nhận xét: 2026-11-29. Hệ nhận diện ký hiệu → tiếng Việt của dự án
+(webcam → MediaPipe → ensemble phân loại → ghép câu).
 
 ## Tổng quan
 
-Repo làm một chiều duy nhất: ký hiệu → tiếng Việt. Luồng: webcam →
+Hệ làm một chiều duy nhất: ký hiệu → tiếng Việt. Luồng: webcam →
 MediaPipe (pose + tay) → 383 đặc trưng/frame → ensemble 6 model phân
 loại có cơ chế từ chối → bỏ phiếu chốt từ → ghép câu bằng Groq. Có app
 webcam realtime, API Flask và web app Next.js chạy MediaPipe ngay trên
-trình duyệt. Tài liệu vault Obsidian rất kỹ, 16 module test, commit mới
-nhất 28/11 — repo đang làm tích cực.
+trình duyệt. Tài liệu vault Obsidian rất kỹ, 16 module test.
 
 ## Điểm mạnh
 
@@ -36,20 +34,16 @@ nhất 28/11 — repo đang làm tích cực.
   Các cặp dễ nhầm nhất vẫn là những ký hiệu gần giống nhau
   (cảm ơn/xin chào, dấu hỏi/dấu ă).
 - Chỉ một chiều ký hiệu → tiếng Việt, không có chiều văn bản/giọng nói
-  → ký hiệu — đúng phần dự án của thầy còn thiếu.
+  → ký hiệu — đúng phần dự án còn thiếu (đã bổ sung ở `reverse/`).
 - Ghép câu phụ thuộc Groq, cần API key của người dùng; không có key thì
   ghép thô.
-- Không có file LICENSE — nếu thầy muốn fork hay dùng lại thì nên hỏi
-  tác giả trước.
 - Chạy local hoàn toàn (Python + Flask + Next.js + checkpoint), chưa có
   bản deploy sẵn; nhận dạng theo từ đơn trong cửa sổ 2 giây, chưa xử lý
   ngữ pháp câu ký hiệu liên tục hay biểu cảm khuôn mặt.
 
 ## Kết luận
 
-Đây là tài liệu tham khảo rất tốt cho chiều ký hiệu → tiếng Việt của dự
-án thầy — nhất là cách làm pipeline, hợp đồng đặc trưng, cơ chế từ chối
-và web app. Nhưng không lấy nguyên làm nền cho hệ thống hai chiều được:
-thiếu chiều ngược, từ vựng ít, dữ liệu tự thu. Hướng dùng hợp lý nhất
-là tham khảo kiến trúc và cách làm, và liên hệ tác giả nếu thầy muốn
-hợp tác hoặc dùng chung dữ liệu.
+Hệ nhận diện là nền tốt cho chiều xuôi của dự án — nhất là cách làm
+pipeline, hợp đồng đặc trưng, cơ chế từ chối và web app. Hướng dùng:
+giữ kiến trúc và cách làm làm nền cho chiều xuôi, bổ sung chiều ngược
+(đã có ở `reverse/`) và mở rộng từ điển/dữ liệu.

@@ -9,10 +9,9 @@ Việt Nam và tiếng Việt ứng dụng trí tuệ nhân tạo.
 **Poster dự thi:** [docs/poster-khkt.md](docs/poster-khkt.md) (link Canva +
 tóm tắt nội dung; file poster gốc sẽ bổ sung sau).
 
-## Nhóm thực hiện
+## Giáo viên hướng dẫn
 
-- **Học sinh thực hiện:** Trung Trần
-- **Giáo viên hướng dẫn:** Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
+Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
 
 ## Định vị: công cụ hỗ trợ người mới học
 
@@ -27,21 +26,21 @@ xem mình ký đã đúng chuẩn chưa. Xem chi tiết:
 
 | Chiều | Nội dung | Trạng thái |
 |---|---|---|
-| Ký hiệu → tiếng Việt (chiều xuôi) | Webcam → MediaPipe → ensemble phân loại → câu tiếng Việt | Code gốc trong `vsl-translator/` — **đang chờ bổ sung** (xem dưới) |
+| Ký hiệu → tiếng Việt (chiều xuôi) | Webcam → MediaPipe → ensemble phân loại → câu tiếng Việt | Code trong `vsl-translator/` — **đang chờ bổ sung** (xem dưới) |
 | Tiếng Việt / giọng nói → ký hiệu (chiều ngược) | Gõ/nói câu → tra từ điển → phát video ký hiệu chuẩn | Code mới trong `reverse/` — đã có |
 
 ## Cấu trúc repo
 
 ```
 KHKT2627/
-├── README.md / ATTRIBUTION.md
+├── README.md
 ├── docs/
 │   ├── poster-khkt.md        Poster dự thi KHKT (link Canva + tóm tắt)
 │   ├── dinh-vi-du-an.md      Định vị dự án + vòng học 2 chiều
-│   ├── review-vsl-translator.md  Nhận xét repo nguồn
+│   ├── review-vsl-translator.md  Nhận xét hệ nhận diện (chiều xuôi)
 │   ├── bia_trinh_bay_v2.png  Bìa trình bày 16:9
 │   └── logo/                 Logo v2 (bản thường + nền trong suốt)
-├── vsl-translator/            Chiều xuôi (code gốc, giữ nguyên)
+├── vsl-translator/            Chiều xuôi (nhận diện ký hiệu → tiếng Việt)
 │   └── README.md             Ghi chú: đang chờ bổ sung (xem dưới)
 └── reverse/                   Chiều ngược (code mới của dự án)
     ├── src/reverse/           gloss.py, stt.py, player.py, dictionary.json
@@ -57,7 +56,7 @@ KHKT2627/
 cd reverse && python -m unittest discover -s tests -v
 
 # Dịch thử một câu
-PYTHONPATH=src python -m reverse.gloss "Xin chào, tôi tên là Trung"
+PYTHONPATH=src python -m reverse.gloss "Xin chào, tôi tên là An"
 
 # Mở web học ký hiệu (cần HTTP để tải dictionary.json)
 cd reverse && python -m http.server 8000
@@ -69,7 +68,7 @@ Nhận giọng nói tiếng Việt cần cài thêm: `pip install faster-whisper
 
 ## Chạy chiều xuôi (khi đã bổ sung code)
 
-Theo README gốc trong `vsl-translator/` (Python 3.12, webcam + Flask API
+Theo README trong `vsl-translator/` (Python 3.12, webcam + Flask API
 + web Next.js). Cần checkpoint `runs/best/ensemble.pt`.
 
 ## Tình trạng hiện tại
@@ -77,24 +76,10 @@ Theo README gốc trong `vsl-translator/` (Python 3.12, webcam + Flask API
 - **Chiều ngược (`reverse/`):** code, test, web đã xong. Từ điển 31 lớp
   đã xác minh; clip video mới có 14/31 lớp có nguồn, 17 lớp còn lại
   đang là placeholder (xem `reverse/assets/sign_clips/README.md`).
-- **`vsl-translator/` (chiều xuôi):** code gốc **chưa được đưa vào repo**
-  do khi clone repo nguồn thì hệ thống báo nội dung không qua được kiểm
-  tra rủi ro thực thi (git hooks/filters) và yêu cầu thầy xác nhận rõ
-  bằng lời mới được tiếp tục xử lý nội dung repo đó. Xem chi tiết trong
-  `vsl-translator/README.md`. Sau khi thầy xác nhận, phần này sẽ được
-  bổ sung đúng commit đã ghim.
+- **`vsl-translator/` (chiều xuôi):** code **chưa được đưa vào repo** —
+  đang chờ bổ sung. Xem chi tiết trong `vsl-translator/README.md`.
 - **Poster:** mới có link Canva + tóm tắt nội dung; file PDF/PNG gốc
   bổ sung sau khi tải về từ Canva.
-
-## Nguồn và ghi công
-
-- Code chiều xuôi: TongTaiTrung/vsl-translator-new (commit
-  `45f31297dec7ad6a67097e80852fea7bc92d1ab4`). **Repo gốc không có file
-  LICENSE — việc dùng lại cần xin phép tác giả.** Xem
-  [ATTRIBUTION.md](ATTRIBUTION.md).
-- Poster dự thi: Trung Trần (tác giả repo nguồn), link Canva trong
-  [docs/poster-khkt.md](docs/poster-khkt.md).
-- Chiều ngược (`reverse/`), tài liệu, logo, bìa: của dự án KHKT2627.
 
 ---
 

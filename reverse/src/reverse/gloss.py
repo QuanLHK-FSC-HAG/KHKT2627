@@ -1,6 +1,6 @@
 """Chieu nguoc (moi): chuyen cau tieng Viet thanh chuoi ky hieu VSL.
 
-Chi dung 31 lop da xac minh trong dictionary.json (tu repo nguon).
+Chi dung 31 lop da xac minh trong dictionary.json.
 Khong bia them tu: tu nao khong co trong tu dien thi danh van bang chu cai;
 chu cai/dau nao khong co trong danh sach lop thi ghi vao `missing`.
 

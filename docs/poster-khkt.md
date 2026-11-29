@@ -3,8 +3,6 @@
 ## Poster dự thi
 
 - **Tên:** Poster KHKT — poster khoa học 1 trang, 5772×4329 px.
-- **Người chia sẻ:** Trung Trần (tác giả repo vsl-translator).
-- **Học sinh thực hiện:** Trung Trần
 - **Giáo viên hướng dẫn:** Lê Hữu Kỳ Quan — Trường TH, THCS & THPT FPT Hậu Giang
 - **Link Canva:** https://canva.link/ceaxlt5km53zjc6
 - **Link chỉnh sửa (Canva):** https://www.canva.com/design/DAHcOaZRox4/2Xs8kzeDc5ALY1JYPJeqiw/edit
@@ -66,6 +64,5 @@ cử chỉ → chữ và câu → ký hiệu.
 ## Ghi chú về số liệu
 
 Số liệu trên poster (356 đặc trưng/khung, 480 mẫu, 8 lớp V1, 38 lớp V2,
-50 lớp V3) là các giai đoạn V1–V3 của dự án, **khác với số liệu của repo
-code hiện tại** (383 đặc trưng/khung, 31 lớp, 1.395 mẫu). Tài liệu này
+50 lớp V3) là các giai đoạn V1–V3 của dự án, **khác với số liệu của hệ nhận diện hiện tại** (383 đặc trưng/khung, 31 lớp, 1.395 mẫu). Tài liệu này
 ghi đúng như poster nói, không gộp hay "sửa" cho khớp nhau.

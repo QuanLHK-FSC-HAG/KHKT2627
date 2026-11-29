@@ -203,7 +203,7 @@
       notes.push("Ký hiệu chưa xác minh với tác giả: " + result.unverified.join(", ") + ".");
     }
     if (!result.signs.length) {
-      notes.push("Chưa có ký hiệu nào để phát — thử gõ ví dụ: Xin chào, tôi tên là Trung");
+      notes.push("Chưa có ký hiệu nào để phát — thử gõ ví dụ: Xin chào, tôi tên là An");
     }
     if (notes.length) {
       warn.textContent = notes.join(" ");

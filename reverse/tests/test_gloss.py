@@ -21,8 +21,8 @@ class TestGloss(unittest.TestCase):
         self.assertEqual(r["missing"], [])
 
     def test_introduction(self):
-        r = vietnamese_to_signs("Tôi tên là Trung", self.d)
-        self.assertEqual(r["signs"], ["toi", "ten_la", "t", "r", "u", "n", "g"])
+        r = vietnamese_to_signs("Tôi tên là An", self.d)
+        self.assertEqual(r["signs"], ["toi", "ten_la", "a", "n"])
         self.assertEqual(r["missing"], [])
 
     def test_thanks(self):
